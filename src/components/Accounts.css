@@ -1,0 +1,80 @@
+.accounts-page {
+  padding: 2rem;
+}
+
+.accounts-page h1 {
+  color: #1a5276;
+  margin-bottom: 1.5rem;
+}
+
+.total-balance-card {
+  background: linear-gradient(135deg, #1a5276 0%, #2874a6 100%);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.total-balance-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.total-balance-card .balance-amount {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.accounts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.account-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.account-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.account-header h3 {
+  color: #1a5276;
+  margin: 0;
+}
+
+.account-number {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.account-balance {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #2874a6;
+  margin-bottom: 1rem;
+}
+
+.account-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-secondary {
+  padding: 0.5rem 1rem;
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: #e9ecef;
+}
